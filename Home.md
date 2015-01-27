@@ -26,36 +26,4 @@ AdminHomesLimit: 5  This is the same thing but for players with the homespawn.ad
 
 Messages.YML
 
-These are the messages sent to the player after commands are run. these can be edited to suit your language. more will be added as more commands and messages are added.
-
-`Home:
-
-HomeSet: Home Set, You Can Now Use /home
-
-SentHome: Welcome Home
-
-NoHomeSet: You First Need To Set a Home With /sethome
-
-HomeRemoved: Home Removed
-
-LimitReached: Sorry But You have Reached The Max Limit Of Homes, Please Use /delhome To Remove A Home
-
-Spawn:
-
-NotSet: You First Need To Set a Spawn With /setspawn
-
-SpawnSet: Spawn Set, You Can Now Use /spawn
-
-SpawnNewSet: Spawn New Set, All New Players Will Be Sent To This Location
-
-SentToSpawn: Welcome To Spawn
-
-Removed: Spawn Removed!
-
-Error:
-
-Args: Too Little or Too Much Infomation
-
-Args+: Too Much Infomation!
-
-Args-: Not Enough Infomation`
+These are the messages sent to the player after commands are run. these can be edited to suit your language. more will be added as more commands and messages are added. It should be self explaitory, if you need any help just PM me or email me at dart2112@lapismc.net
