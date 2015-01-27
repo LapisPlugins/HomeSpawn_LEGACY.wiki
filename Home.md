@@ -30,32 +30,32 @@ These are the messages sent to the player after commands are run. these can be e
 
 Home:
 
-  HomeSet: Home Set, You Can Now Use /home
+***  HomeSet: Home Set, You Can Now Use /home
 
-  SentHome: Welcome Home
+ *** SentHome: Welcome Home
 
-  NoHomeSet: You First Need To Set a Home With /sethome
+ *** NoHomeSet: You First Need To Set a Home With /sethome
 
-  HomeRemoved: Home Removed
+***  HomeRemoved: Home Removed
 
-  LimitReached: Sorry But You have Reached The Max Limit Of Homes, Please Use /delhome To Remove A Home
+***  LimitReached: Sorry But You have Reached The Max Limit Of Homes, Please Use /delhome To Remove A Home
 
 Spawn:
 
-  NotSet: You First Need To Set a Spawn With /setspawn
+***  NotSet: You First Need To Set a Spawn With /setspawn
 
-  SpawnSet: Spawn Set, You Can Now Use /spawn
+***  SpawnSet: Spawn Set, You Can Now Use /spawn
 
-  SpawnNewSet: Spawn New Set, All New Players Will Be Sent To This Location
+***  SpawnNewSet: Spawn New Set, All New Players Will Be Sent To This Location
 
-  SentToSpawn: Welcome To Spawn
+***  SentToSpawn: Welcome To Spawn
 
-  Removed: Spawn Removed!
+***  Removed: Spawn Removed!
 
 Error:
 
-  Args: Too Little or Too Much Infomation
+***  Args: Too Little or Too Much Infomation
 
-  Args+: Too Much Infomation!
+***  Args+: Too Much Infomation!
 
-  Args-: Not Enough Infomation
+***  Args-: Not Enough Infomation
