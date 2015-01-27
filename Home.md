@@ -28,7 +28,7 @@ Messages.YML
 
 These are the messages sent to the player after commands are run. these can be edited to suit your language. more will be added as more commands and messages are added.
 
-'Home:
+`Home:
 
 HomeSet: Home Set, You Can Now Use /home
 
@@ -58,4 +58,4 @@ Args: Too Little or Too Much Infomation
 
 Args+: Too Much Infomation!
 
-Args-: Not Enough Infomation'
+Args-: Not Enough Infomation`
