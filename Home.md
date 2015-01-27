@@ -13,10 +13,15 @@ You only need to worry about the Messages.YML and the config.YML
 config.YML
 
 ConfigVersion: Not Used Yet   As said this is not used yet but will be soon
+
 AutoUpdate: true   This is used to disable downloading of updates
+
 Metrics: true   This is used to disable the sending of data to mcstats.org
+
 VIPHomesLimit: 3   Players with the homespawn.vip permission will only be able to have this many homes, this includes the default /home
+
 AdminHomesLimit: 5  This is the same thing but for players with the homespawn.admin permission
+
 
 
 Messages.YML
